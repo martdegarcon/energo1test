@@ -1,0 +1,13 @@
+:root{--body-copy:18px;--minimum-copy:16px}
+body{font-size:var(--body-copy)}
+p,li,input,select,textarea{font-size:var(--body-copy)!important;line-height:1.6}
+button{font-size:var(--minimum-copy)!important}
+.brand,.brand span,.main-nav a,.header-cta,.menu-toggle,.eyebrow,.kicker,.btn,.section-label,.machin-link,.machin-outline,small,figcaption{font-size:var(--minimum-copy)!important;line-height:1.4}
+.feature-meta span,.feature-meta strong,.hero-side-note span,.hero-side-note strong,.about-fact span,.equipment-top span,.equipment-spec small,.equipment-spec strong,.equipment-card>b,.service-list article>span,.service-list li,.why-grid span,.proof-cards-grid span,.proof-cards-grid b,.insight-grid span,.contact-categories span,.contact-form label>span,.machin-footer nav a,.footer-contact a,.footer-contact span,.machin-footer>small{font-size:var(--minimum-copy)!important;line-height:1.4}
+.statement-media>span,.why-photo>span{font-size:var(--minimum-copy)!important;line-height:1.4}
+.equipment-card>p,.service-list p,.why-grid p,.proof-cards-grid p{font-size:var(--body-copy)!important;line-height:1.6}
+.catalog-page .catalog-workflow span,.catalog-page .filter-title,.catalog-page .filter-title button,.catalog-page .filters label>span,.catalog-page .filter-note a,.catalog-page .results-head span,.catalog-page .tags span,.catalog-page .product-info dt,.catalog-page .product-info dd,.catalog-page .card-actions a,.catalog-page .add-spec,.catalog-page .spec-head span,.catalog-page .spec-item span,.catalog-page #clear-spec,.catalog-page .site-footer nav a,.catalog-page .site-footer>div{font-size:var(--minimum-copy)!important;line-height:1.4}
+.catalog-page .filter-note>b{font-size:var(--minimum-copy)!important;line-height:1.4}
+.catalog-page .product-info>p,.catalog-page .filter-note p,.catalog-page .spec-empty{font-size:var(--body-copy)!important;line-height:1.6}
+@media(max-width:600px){:root{--body-copy:18px;--minimum-copy:16px}}
+.machin-home .machin-hero-video,.machin-home .machin-feature img,.machin-home .about-collage img,.machin-home .statement-media img,.machin-home .equipment-card img,.machin-home .services-layout>figure img,.machin-home .why-photo img,.machin-home .insight-grid img,.catalog-page .product-image img{filter:saturate(.96) contrast(1.02)}

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог металлических опор ЛЭП Энерго-1: поиск по напряжению, конструкции и назначению, сбор спецификации и запрос ТКП.">
+  <title>Каталог опор ЛЭП — Энерго-1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="typography.css">
+</head>
+<body class="catalog-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Энерго-1, главная"><img src="assets/logo.png" alt="Энерго-1"><span>Индустриальные<br><b>решения</b></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Меню</button>
+    <nav class="main-nav" id="main-nav"><a class="active" href="catalog.html">Каталог</a><a href="index.html#capabilities">Возможности</a><a href="index.html#experience">Опыт</a><a href="index.html#documents">Документы</a><a href="index.html#process">Процесс</a></nav>
+    <button class="header-cta spec-open" type="button">Спецификация <span class="spec-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="catalog-hero">
+      <div><p class="eyebrow">Каталог / 1 535 позиций</p><h1>Опоры ЛЭП<br>по параметрам проекта.</h1><p>Найдите типовое решение, проверьте основные характеристики и добавьте позиции в спецификацию для запроса ТКП.</p></div>
+      <div class="catalog-workflow"><span>01 / Найти</span><span>02 / Проверить</span><span>03 / Собрать</span><span>04 / Отправить</span></div>
+    </section>
+
+    <section class="catalog-shell">
+      <aside class="filters" aria-label="Фильтры каталога">
+        <div class="filter-title"><span>Фильтры</span><button id="reset-filters" type="button">Сбросить</button></div>
+        <label class="search-field"><span>Поиск по марке</span><input id="catalog-search" type="search" placeholder="Например, ПМ110-1К"></label>
+        <label><span>Класс напряжения</span><select id="filter-voltage"><option value="all">Все классы</option><option value="10">10 кВ</option><option value="35">35 кВ</option><option value="110">110 кВ</option><option value="220">220 кВ</option><option value="330">330 кВ</option><option value="500">500 кВ</option></select></label>
+        <label><span>Конструкция</span><select id="filter-construction"><option value="all">Все конструкции</option><option value="multifaceted">Многогранная</option><option value="lattice">Решётчатая</option><option value="hybrid">Комбинированная</option><option value="vkpp">ВКПП</option></select></label>
+        <label><span>Назначение</span><select id="filter-purpose"><option value="all">Все назначения</option><option value="intermediate">Промежуточная</option><option value="anchor">Анкерная</option><option value="angle">Анкерно-угловая</option><option value="terminal">Концевая</option><option value="transition">Переходная</option></select></label>
+        <div class="filter-note"><b>Нужна нестандартная опора?</b><p>Добавьте близкое решение в спецификацию и опишите отличия в запросе.</p><a href="mailto:info@energo-1.ru?subject=Нестандартная%20опора">Написать инженеру ↗</a></div>
+      </aside>
+
+      <div class="results-area">
+        <div class="results-head"><p>Найдено: <strong id="results-count">12</strong></p><span>Демонстрационная выборка каталога</span></div>
+        <div class="catalog-products" id="catalog-products">
+          <article class="product-card" data-name="МПГ330-1" data-voltage="330" data-construction="multifaceted" data-purpose="intermediate">
+            <div class="product-image"><img src="assets/photo-day-1.png" alt="Опора МПГ330-1"></div><div class="product-info"><div class="tags"><span>330 кВ</span><span>Многогранная</span></div><h2>МПГ330-1</h2><p>Промежуточная опора для одноцепной воздушной линии.</p><dl><div><dt>Назначение</dt><dd>Промежуточная</dd></div><div><dt>Документация</dt><dd>Чертёж / КМД</dd></div></dl><div class="card-actions"><a href="https://energo-1.ru/opory-lep/product/1-promezhutochnaya-opora-mpg330-1">Карточка ↗</a><button class="add-spec" type="button">В спецификацию +</button></div></div>
+          </article>
+          <article class="product-card" data-name="ПС10-13" data-voltage="10" data-construction="lattice" data-purpose="intermediate">
+            <div class="product-image"><img src="assets/photo-day-3.png" alt="Опора ПС10-13"></div><div class="product-info"><div class="tags"><span>10 кВ</span><span>Решётчатая</span></div><h2>ПС10-13</h2><p>Промежуточная стальная опора распределительной линии.</p><dl><div><dt>Назначение</dt><dd>Промежуточная</dd></div><div><dt>Документация</dt><dd>Чертёж</dd></div></dl><div class="card-actions"><a href="https://energo-1.ru/opory-lep/product/2-promezhutochnaya-opora-ps10-13">Карточка ↗</a><button class="add-spec" type="button">В спецификацию +</button></div></div>
+          </article>
+          <article class="product-card" data-name="ПМ110-1Ф4" data-voltage="110" data-construction="multifaceted" data-purpose="intermediate">
+            <div class="product-image"><img src="assets/photo-day-8.png" alt="Опора ПМ110-1Ф4"></div><div class="product-info"><div class="tags"><span>110 кВ</span><span>Многогранная</span></div><h2>ПМ110-1Ф4</h2><p>Промежуточная многогранная опора ВЛ 110 кВ.</p><dl><div><dt>Назначение</dt><dd>Промежуточная</dd></div><div><dt>Документация</dt><dd>Чертёж / КМД</dd></div></dl><div class="card-actions"><a href="https://energo-1.ru/opory-lep/product/3-promezhutochnaya-opora-pm110-1f4">Карточка ↗</a><button class="add-spec" type="button">В спецификацию +</button></div></div>
+          </article>
+          <article class="product-card" data-name="2МП500-1В" data-voltage="500" data-construction="multifaceted" data-purpose="intermediate">
+            <div class="product-image"><img src="assets/photo-day-1.png" alt="Опора 2МП500-1В"></div><div class="product-info"><div class="tags"><span>500 кВ</span><span>Многогранная</span></div><h2>2МП500-1В</h2><p>Двухцепная промежуточная опора магистральной ВЛ.</p><dl><div><dt>Назначение</dt><dd>Промежуточная</dd></div><div><dt>Документация</dt><dd>По запросу</dd></div></dl><div class="card-actions"><a href="https://energo-1.ru/opory-lep/product/4-promezhutochnaya-opora-2mp500-1v">Карточка ↗</a><button class="add-spec" type="button">В спецификацию +</button></div></div>
+          </article>
+          <article class="product-card" data-name="ОАС10-5" data-voltage="10" data-construction="lattice" data-purpose="anchor">
+            <div class="product-image"><img src="assets/photo-day-3.png" alt="Опора ОАС10-5"></div><div class="product-info"><div class="tags"><span>10 кВ</span><span>Решётчатая</span></div><h2>ОАС10-5</h2><p>Анкерная ответвительная опора распределительной линии.</p><dl><div><dt>Назначение</dt><dd>Анкерная</dd></div><div><dt>Документация</dt><dd>Чертёж</dd></div></dl><div class="card-actions"><a href="https://energo-1.ru/opory-lep/product/5-ankernaya-otvetvitelnaya-opora-oas10-5">Карточка ↗</a><button class="add-spec" type="button">В спецификацию +</button></div></div>
+          </article>
+          <article class="product-card" data-name="УАМ35-4" data-voltage="35" data-construction="hybrid" data-purpose="angle">
+            <div class="product-image"><img src="assets/photo-day-13.png" alt="Опора УАМ35-4"></div><div class="product-info"><div class="tags"><span>35 кВ</span><span>Комбинированная</span></div><h2>УАМ35-4</h2><p>Анкерно-угловая опора для изменения направления трассы.</p><dl><div><dt>Назначение</dt><dd>Анкерно-угловая</dd></div><div><dt>Документация</dt><dd>Чертёж / КМД</dd></div></dl><div class="card-actions"><a href="https://energo-1.ru/opory-lep/product/6-ankerno-uglovaya-opora-uam35-4">Карточка ↗</a><button class="add-spec" type="button">В спецификацию +</button></div></div>
+          </article>
+          <article class="product-card" data-name="ПМ35-1Ф-17" data-voltage="35" data-construction="multifaceted" data-purpose="intermediate">
+            <div class="product-image"><img src="assets/photo-day-13.png" alt="Опора ПМ35-1Ф-17"></div><div class="product-info"><div class="tags"><span>35 кВ</span><span>Многогранная</span></div><h2>ПМ35-1Ф-17</h2><p>Промежуточная опора для компактной трассы ВЛ 35 кВ.</p><dl><div><dt>Назначение</dt><dd>Промежуточная</dd></div><div><dt>Документация</dt><dd>Чертёж</dd></div></dl><div class="card-actions"><a href="https://energo-1.ru/opory-lep/product/7-promezhutochnaya-opora-pm35-1f-17">Карточка ↗</a><button class="add-spec" type="button">В спецификацию +</button></div></div>
+          </article>
+          <article class="product-card" data-name="ПМ110-1К" data-voltage="110" data-construction="multifaceted" data-purpose="intermediate">
+            <div class="product-image"><img src="assets/photo-day-8.png" alt="Опора ПМ110-1К"></div><div class="product-info"><div class="tags"><span>110 кВ</span><span>Многогранная</span></div><h2>ПМ110-1К</h2><p>Компактная промежуточная опора с вертикальным расположением фаз.</p><dl><div><dt>Назначение</dt><dd>Промежуточная</dd></div><div><dt>Документация</dt><dd>Чертёж / КМД</dd></div></dl><div class="card-actions"><a href="https://energo-1.ru/opory-lep/product/8-promezhutochnaya-opora-pm110-1k">Карточка ↗</a><button class="add-spec" type="button">В спецификацию +</button></div></div>
+          </article>
+          <article class="product-card" data-name="ПМД330-2Т-4" data-voltage="330" data-construction="multifaceted" data-purpose="intermediate">
+            <div class="product-image"><img src="assets/photo-day-1.png" alt="Опора ПМД330-2Т-4"></div><div class="product-info"><div class="tags"><span>330 кВ</span><span>Многогранная</span></div><h2>ПМД330-2Т-4</h2><p>Промежуточная двухцепная опора высокого класса напряжения.</p><dl><div><dt>Назначение</dt><dd>Промежуточная</dd></div><div><dt>Документация</dt><dd>По запросу</dd></div></dl><div class="card-actions"><a href="https://energo-1.ru/opory-lep/product/9-promezhutochnaya-opora-pmd330-2t-4">Карточка ↗</a><button class="add-spec" type="button">В спецификацию +</button></div></div>
+          </article>
+          <article class="product-card" data-name="УПС10-10" data-voltage="10" data-construction="lattice" data-purpose="angle">
+            <div class="product-image"><img src="assets/photo-day-3.png" alt="Опора УПС10-10"></div><div class="product-info"><div class="tags"><span>10 кВ</span><span>Решётчатая</span></div><h2>УПС10-10</h2><p>Промежуточно-угловая опора распределительной сети.</p><dl><div><dt>Назначение</dt><dd>Угловая</dd></div><div><dt>Документация</dt><dd>Чертёж</dd></div></dl><div class="card-actions"><a href="https://energo-1.ru/opory-lep/product/11-promezhutochno-uglovaya-opora-ups10-10">Карточка ↗</a><button class="add-spec" type="button">В спецификацию +</button></div></div>
+          </article>
+          <article class="product-card" data-name="АМ220-1" data-voltage="220" data-construction="multifaceted" data-purpose="anchor">
+            <div class="product-image"><img src="assets/photo-day-13.png" alt="Опора АМ220-1"></div><div class="product-info"><div class="tags"><span>220 кВ</span><span>Многогранная</span></div><h2>АМ220-1</h2><p>Анкерная опора ВЛ 220 кВ для восприятия продольных усилий.</p><dl><div><dt>Назначение</dt><dd>Анкерная</dd></div><div><dt>Документация</dt><dd>Чертёж / КМД</dd></div></dl><div class="card-actions"><a href="https://energo-1.ru/opory-lep/product/12-ankernaya-opora-am220-1">Карточка ↗</a><button class="add-spec" type="button">В спецификацию +</button></div></div>
+          </article>
+          <article class="product-card" data-name="КМ110-6" data-voltage="110" data-construction="multifaceted" data-purpose="terminal">
+            <div class="product-image"><img src="assets/photo-day-8.png" alt="Опора КМ110-6"></div><div class="product-info"><div class="tags"><span>110 кВ</span><span>Многогранная</span></div><h2>КМ110-6</h2><p>Концевая опора для выхода линии к подстанции или переходному пункту.</p><dl><div><dt>Назначение</dt><dd>Концевая</dd></div><div><dt>Документация</dt><dd>По запросу</dd></div></dl><div class="card-actions"><a href="https://energo-1.ru/opory-lep/product/26-koncevaya-opora-km110-6">Карточка ↗</a><button class="add-spec" type="button">В спецификацию +</button></div></div>
+          </article>
+        </div>
+        <div class="no-results" id="no-results" hidden><strong>Ничего не найдено</strong><p>Измените параметры или отправьте задачу инженеру — подберём близкое решение.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="spec-panel" id="spec-panel" aria-hidden="true" aria-label="Спецификация">
+    <div class="spec-head"><div><span>Спецификация</span><strong><span class="spec-count">0</span> позиций</strong></div><button class="spec-close" type="button" aria-label="Закрыть">×</button></div>
+    <div class="spec-items" id="spec-items"><p class="spec-empty">Добавляйте нужные опоры из каталога. Список войдёт в письмо инженеру.</p></div>
+    <div class="spec-footer"><a class="btn primary disabled" id="send-spec" href="mailto:info@energo-1.ru">Отправить на расчёт <span>→</span></a><button id="clear-spec" type="button">Очистить список</button></div>
+  </aside>
+  <div class="panel-backdrop" id="panel-backdrop"></div>
+
+  <footer class="site-footer"><a class="brand" href="index.html"><img src="assets/logo.png" alt=""><span>Энерго-1</span></a><p>Каталог опор ЛЭП и ВКПП.</p><nav><a href="index.html">Главная</a><a href="index.html#documents">Документы</a><a href="mailto:info@energo-1.ru">Получить ТКП</a></nav><div><span>Санкт-Петербург</span><span>© 2026 ООО «Энерго-1»</span></div></footer>
+  <script src="script.js"></script><script src="catalog.js"></script>
+</body>
+</html>
